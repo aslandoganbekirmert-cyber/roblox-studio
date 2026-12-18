@@ -1,0 +1,43 @@
+{
+ "title": "truck-p1",
+ "scene": ["truck-lib.js", "scene-p1.js"],
+ "audio": "horror",
+ "titles": {"en": "Hide When The Ice Cream Truck Sings", "tr": "Gece Dondurma Arabası Gelirse Saklan"},
+ "part": {"en": "PART 1", "tr": "PART 1"},
+ "end": {"en": ["PART 2", "on my channel"], "tr": ["PART 2", "kanalımda"]},
+ "voices": {"en": ["en-US-ChristopherNeural", "+16%"], "tr": ["tr-TR-AhmetNeural", "+14%"]},
+ "cut": "behind.hit+0.65",
+ "beats": [
+  {"shot": "hook",   "en": "In this town, when the *ice *cream *truck plays at night... you [hide].", "tr": "Bu kasabada *dondurma *arabası gece çalarsa... [saklanırsın]."},
+  {"shot": "sam",    "en": "Last summer, Sam [didn't].",                              "tr": "Geçen yaz Sam [saklanmadı]."},
+  {"shot": "cap",    "en": "In the morning, only his [cap] was left.",                "tr": "Sabah geriye sadece [şapkası] kalmıştı."},
+  {"shot": "hide",   "en": "So every night at nine, my sister and I [hide].",         "tr": "O yüzden her gece dokuzda kardeşimle [saklanırız]."},
+  {"shot": "empty",  "en": "But tonight, Mia's bed was [empty].",                     "tr": "Ama bu gece Mia'nın yatağı [boştu]."},
+  {"shot": "walk",   "en": "She was walking toward the [music].",                     "tr": "[Müziğe] doğru yürüyordu."},
+  {"shot": "ran",    "en": "I grabbed my *flashlight and [ran].",                     "tr": "*Feneri kaptım ve [koştum]."},
+  {"shot": "hand",   "en": "The window opened... and a long black [hand] held out a cone.", "tr": "Pencere açıldı... uzun siyah bir [el] dondurma uzattı."},
+  {"shot": "pull",   "en": "I pulled her back just in [time].",                       "tr": "Onu son anda geri [çektim]."},
+  {"shot": "locked", "en": "We ran home. The door was [locked].",                     "tr": "Eve koştuk. Kapı [kilitliydi]."},
+  {"shot": "out",    "en": "Then every *light went [out].", "gap": 1.0,               "tr": "Sonra bütün *ışıklar [söndü]."},
+  {"shot": "behind", "en": "And the *music started again... right [behind] us.", "gap": 2.2, "tr": "Ve *müzik yeniden başladı... tam [arkamızda]."}
+ ],
+ "cues": [
+  {"fx": "drone", "from": "hook.t0", "to": "out.hit+0.3", "amp": 0.07},
+  {"fx": "jingle", "from": "hook.t0+0.2", "to": "cap.t0", "amp": 0.07},
+  {"fx": "sting", "at": "cap.hit", "amp": 0.45},
+  {"fx": "jingle", "from": "hide.hit", "to": "walk.t0", "amp": 0.13},
+  {"fx": "sting", "at": "empty.hit", "amp": 0.3},
+  {"fx": "jingle", "from": "walk.t0", "to": "pull.hit", "amp": 0.15, "detune": 0.04, "slow": 1.15, "wob": 0.015},
+  {"fx": "heartbeat", "at": "walk.hit", "n": 2},
+  {"fx": "click", "at": "ran.t0+0.25"},
+  {"fx": "riser", "from": "ran.hit", "to": "hand.t0+0.4", "amp": 0.35},
+  {"fx": "creak", "at": "hand.t0", "dur": 0.8, "amp": 0.35},
+  {"fx": "heartbeat", "at": "hand.hit", "n": 3},
+  {"fx": "slam", "at": "pull.hit"},
+  {"fx": "rattle", "at": "locked.t0+0.3", "n": 5},
+  {"fx": "click", "at": "locked.hit"},
+  {"fx": "pops", "at": "out.t0+0.3", "n": 5, "step": 0.22},
+  {"fx": "jingle", "from": "behind.w3", "to": "behind.hit+0.6", "amp": 0.16, "detune": 0.1, "slow": 1.5, "wob": 0.035},
+  {"fx": "boom", "at": "behind.hit"}
+ ]
+}

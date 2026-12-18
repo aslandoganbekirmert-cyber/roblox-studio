@@ -1,0 +1,32 @@
+{
+ "title": "ice-cream-truck",
+ "scene": "scene-truck.js",
+ "style": "horror",
+ "audio": "horror",
+ "titles": {"en": "Hide When The Ice Cream Truck Sings", "tr": "Gece Dondurma Arabası Gelirse Saklan"},
+ "voices": {"en": ["en-US-ChristopherNeural", "+16%"], "tr": ["tr-TR-AhmetNeural", "+14%"]},
+ "monster_voice": {"en": ["en-US-ChristopherNeural", "-5%"], "tr": ["tr-TR-AhmetNeural", "-5%"]},
+ "beats": [
+  {"shot": "hook",     "en": "In this town, when the *ice *cream *truck plays at night, every kid [hides] under their *bed.", "tr": "Bu kasabada gece *dondurma *arabası çalınca, her çocuk yatağının altına [saklanır]."},
+  {"shot": "cone",     "en": "Last summer, one boy stayed out for a [cone].",              "tr": "Geçen yaz bir çocuk *dondurma almak için dışarıda [kaldı]."},
+  {"shot": "cap",      "en": "All they found was his [cap].",                              "tr": "Geriye sadece [şapkası] kaldı."},
+  {"shot": "nine",     "en": "So at nine, when the [music] starts...",                     "tr": "O yüzden saat dokuzda [müzik] başlayınca..."},
+  {"shot": "runhome",  "en": "every kid [runs] home.",                                     "tr": "bütün çocuklar eve [koşar]."},
+  {"shot": "lock",     "en": "Windows shut. Doors [lock].",                                "tr": "Pencereler kapanır. Kapılar [kilitlenir]."},
+  {"shot": "sister",   "en": "But tonight, Leo's little [sister] was still on the *swings.", "tr": "Ama bu gece, Efe'nin küçük [kardeşi] hâlâ *salıncaktaydı."},
+  {"shot": "flash",    "en": "Leo grabbed the [flashlight].",                              "tr": "Efe [feneri] kaptı."},
+  {"shot": "turn",     "en": "The *truck [turned] onto their street.",                      "tr": "*Araba onların sokağına [döndü]."},
+  {"shot": "closer1",  "en": "[Closer].",                                                  "tr": "[Yaklaştı]."},
+  {"shot": "closer2",  "en": "[Closer].",                                                  "tr": "Daha da [yaklaştı]."},
+  {"shot": "found",    "en": "He found Mia under the last [streetlight].",                 "tr": "Ela'yı son sokak [lambasının] altında buldu."},
+  {"shot": "run",      "en": "[Run]!",                                                     "tr": "[Koş]!"},
+  {"shot": "pound",    "en": "They pounded on their *door. [Nobody] answered.",            "tr": "Kapılarına vurdular. [Kimse] açmadı."},
+  {"shot": "blackout", "en": "Then the last *light went [out].", "gap": 2.9,               "tr": "Sonra son *ışık da [söndü]."},
+  {"shot": "back",     "en": "When it came [back], every *door on the street was open.",   "tr": "Işık geri [geldiğinde], sokaktaki bütün *kapılar açıktı."},
+  {"shot": "beds",     "en": "Every *bed was [empty].", "gap": 0.45,                        "tr": "Bütün *yataklar [boştu]."},
+  {"shot": "twist1",   "en": "The kids were [never] hiding from the *truck.",              "tr": "Çocuklar *arabadan [saklanmıyordu]."},
+  {"shot": "twist2",   "en": "The *song told it where to [find] them.",                     "tr": "*Şarkı ona, çocukları nerede [bulacağını] söylüyordu."},
+  {"shot": "door",     "en": "Leo's door slowly [opened].",                                "tr": "Efe'nin kapısı yavaşça [açıldı]."},
+  {"shot": "monster",  "en": "You're [late].", "monster": true, "gap": 1.6,                "tr": "Geç [kaldın].", "monster": true}
+ ]
+}

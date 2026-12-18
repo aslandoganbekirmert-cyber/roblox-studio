@@ -1,0 +1,36 @@
+{
+ "title": "truck-p2",
+ "scene": ["truck-lib.js", "scene-p2.js"],
+ "audio": "horror",
+ "titles": {"en": "Hide When The Ice Cream Truck Sings", "tr": "Gece Dondurma Arabası Gelirse Saklan"},
+ "part": {"en": "PART 2", "tr": "PART 2"},
+ "end": {"en": ["THE END", "follow for more"], "tr": ["SON", "takip et"]},
+ "voices": {"en": ["en-US-ChristopherNeural", "+16%"], "tr": ["tr-TR-AhmetNeural", "+14%"]},
+ "monster_voice": {"en": ["en-US-ChristopherNeural", "-5%"], "tr": ["tr-TR-AhmetNeural", "-5%"]},
+ "cut": "late.hit+2.2",
+ "beats": [
+  {"shot": "recap",   "en": "The music was right behind us. I didn't [turn] around.", "tr": "Müzik tam arkamızdaydı. [Dönmedim]."},
+  {"shot": "gone",    "en": "When the *lights came back, the *truck was [gone].",     "tr": "*Işıklar geri geldiğinde *araba [gitmişti]."},
+  {"shot": "street",  "en": "So was every *kid on our [street].",                      "tr": "Sokaktaki bütün *çocuklar da [gitmişti]."},
+  {"shot": "beds",    "en": "Every bed was [empty].",                                  "tr": "Bütün yataklar [boştu]."},
+  {"shot": "warning", "en": "The *song was never a [warning].",                        "tr": "O *şarkı hiçbir zaman bir [uyarı] değildi."},
+  {"shot": "calling", "en": "It was [calling] the kids who hid.",                      "tr": "Saklanan çocukları [çağırıyordu]."},
+  {"shot": "humming", "en": "And Mia... was [humming] it.",                            "tr": "Ve Mia... onu [mırıldanıyordu]."},
+  {"shot": "door",    "en": "Then our door slowly [opened].",                          "tr": "Sonra kapımız yavaşça [açıldı]."},
+  {"shot": "late",    "en": "You're [late].", "monster": true, "gap": 3.0,             "tr": "Geç [kaldın].", "monster": true}
+ ],
+ "cues": [
+  {"fx": "drone", "from": "recap.t0", "to": "late.hit+0.6", "amp": 0.08},
+  {"fx": "jingle", "from": "recap.t0", "to": "recap.hit", "amp": 0.12, "detune": 0.1, "slow": 1.5, "wob": 0.035},
+  {"fx": "heartbeat", "at": "recap.t0+0.3", "n": 3},
+  {"fx": "pops", "at": "gone.t0+0.1", "n": 4, "step": 0.18},
+  {"fx": "sting", "at": "street.hit", "amp": 0.35},
+  {"fx": "creak", "at": "beds.t0+0.2", "dur": 0.7, "amp": 0.2},
+  {"fx": "sting", "at": "warning.hit", "amp": 0.3},
+  {"fx": "jingle", "from": "calling.t0", "to": "humming.t0", "amp": 0.07, "detune": 0.06, "slow": 1.3, "wob": 0.03},
+  {"fx": "hum", "from": "humming.t0+0.2", "to": "door.t0+0.6", "amp": 0.13},
+  {"fx": "creak", "at": "door.t0+0.1", "dur": 2.0, "amp": 0.45},
+  {"fx": "boom", "at": "late.hit"},
+  {"fx": "jingle", "from": "late.hit+0.7", "to": "late.hit+2.1", "amp": 0.1, "detune": 0.02, "slow": 1.1}
+ ]
+}

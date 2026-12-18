@@ -1,0 +1,67 @@
+{
+ "title": "lie-oof",
+ "voices": {
+  "en": [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ],
+  "tr": [
+   "tr-TR-AhmetNeural",
+   "+6%"
+  ]
+ },
+ "beats": [
+  {
+   "shot": "hook",
+   "en": "In this town, if you tell a lie... you go [oof].",
+   "tr": "Bu kasabada yalan söylersen... [oof] olursun."
+  },
+  {
+   "shot": "honest",
+   "en": "So everyone here is *brutally *honest.",
+   "tr": "O yüzden burada herkes *acımasızca *dürüst."
+  },
+  {
+   "shot": "mom",
+   "en": "Yesterday, my mom found the cookie jar... [empty].",
+   "tr": "Dün annem kurabiye kavanozunu buldu... [bomboş]."
+  },
+  {
+   "shot": "look",
+   "en": "She asked who ate them. And everyone looked at [me].",
+   "tr": "Kimin yediğini sordu. Ve herkes [bana] baktı."
+  },
+  {
+   "shot": "lie",
+   "en": "So I said... it [wasn't] me.",
+   "tr": "Ben de dedim ki... ben [yemedim]."
+  },
+  {
+   "shot": "nothing",
+   "en": "[Nothing] happened.",
+   "tr": "[Hiçbir] şey olmadı."
+  },
+  {
+   "shot": "reveal",
+   "en": "I'm the only one in this town... who can *lie.",
+   "tr": "Bu kasabada yalan söyleyebilen... tek kişi *benim."
+  },
+  {
+   "shot": "cta",
+   "en": "Follow for *part *two.",
+   "tr": "*İkinci *bölüm için takip et."
+  }
+ ],
+ "titles": {
+  "en": "In this town: lie = OOF",
+  "tr": "Bu kasabada: yalan = OOF"
+ },
+ "scene": "scene-lie.js",
+ "sfx": [
+  [
+   "hook",
+   "pop"
+  ]
+ ],
+ "bed": null
+}

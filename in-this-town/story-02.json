@@ -1,0 +1,19 @@
+{
+ "title": "count-the-kids",
+ "scene": "scene-count.js",
+ "bed": "drone",
+ "sfx": [["count2", "sting"], ["door", "sting"]],
+ "titles": {"en": "In this town: never count the kids", "tr": "Bu kasabada: çocukları asla sayma"},
+ "voices": {"en": ["en-US-AndrewMultilingualNeural", "-4%"], "tr": ["tr-TR-AhmetNeural", "-2%"]},
+ "beats": [
+  {"shot": "hook",   "en": "In this town, when the streetlights turn on... you never [count] the kids outside.", "tr": "Bu kasabada sokak lambaları yanınca... dışarıdaki çocukları asla [sayma]."},
+  {"shot": "sister", "en": "My little sister didn't know the *rule.",                                       "tr": "Küçük kız kardeşim bu *kuralı bilmiyordu."},
+  {"shot": "count1", "en": "She counted the kids on our street. One. Two. Three. Four. [Five].",           "tr": "Sokaktaki çocukları saydı. Bir. İki. Üç. Dört. [Beş]."},
+  {"shot": "count2", "en": "Then she counted again... [six].",                                              "tr": "Sonra tekrar saydı... [altı]."},
+  {"shot": "freeze", "en": "Everyone froze. Nobody had a *sixth *friend.",                                  "tr": "Herkes donup kaldı. Kimsenin *altıncı bir *arkadaşı yoktu."},
+  {"shot": "name",   "en": "It tilted its head... and whispered her [name].",                               "tr": "Başını yana eğdi... ve kardeşimin [adını] fısıldadı."},
+  {"shot": "run",    "en": "I grabbed her hand and we [ran].",                                              "tr": "Elini tuttum ve [koştuk]."},
+  {"shot": "door",   "en": "We made it to our door. I counted us... [three].",                              "tr": "Kapımıza vardık. Bizi saydım... [üç]."},
+  {"shot": "cta",    "en": "Follow... before it counts *you.",                                               "tr": "Takip et... o seni *saymadan."}
+ ]
+}

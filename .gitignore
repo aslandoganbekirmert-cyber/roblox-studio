@@ -1,0 +1,39 @@
+# kurulumla yeniden oluşanlar
+node_modules/
+tts-venv/
+.venv/
+dist/
+.DS_Store
+*.log
+
+# üretim çıktıları (videolar ve ara dosyalar)
+in-this-town/build/
+in-this-town/out/
+**/out/
+*.mp4
+*.m4a
+*.mp3
+*.wav
+
+# yeniden klonlanabilen referans repolar ve eski denemeler
+repo/
+blocky-spike/
+ornek/
+vendor/claude-shorts/
+vendor/claude-shorts-skills/
+vendor/threejs-game-skills/
+
+# blockrig: sadece motor + template + bizim proje
+vendor/blockrig/.git-upstream/
+vendor/blockrig/examples/*
+!vendor/blockrig/examples/template/
+!vendor/blockrig/examples/ice-cream/
+vendor/blockrig/docs/*.mp4
+
+# gizli anahtarlar
+.env
+.env.*
+*.pem
+
+in-this-town/.work/
+vendor/blockrig/docs/*.gif
